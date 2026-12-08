@@ -11,8 +11,7 @@ Offline water meter billing, customer account management, and financial reportin
 - **100% Offline & Lightweight:** Works locally on Android without monthly server costs or ads.
 
 ## Admin Access
-- **Default Admin Password (1234):** ` *change it in **Settings** right after first login)*
-
+- **Default Admin Password (4 digits):** \1234` (Change this PIN in Settings right after your first login)`
 ## Download
 - **GitHub Releases (v1.1.0):** https://github.com/voiceschedulefdl/pamsimas-billing-pos/releases/tag/v1.1.0
 - **Direct APK Download:** https://github.com/voiceschedulefdl/pamsimas-billing-pos/releases/download/v1.1.0/PAMSIMAS-Billing-POS-v1.1.0.apk
@@ -32,8 +31,7 @@ Aplikasi manajemen pembayaran air, pencatatan meteran, tagihan pelanggan, dan la
 - **100% Offline & Tanpa Biaya Server:** Data tersimpan lokal di perangkat tanpa ketergantungan langganan server bulanan maupun iklan.
 
 ## Akses Admin
-- **Password / PIN Default Admin (1234):** `* segera ubah di menu **Settings** setelah login pertama)*
-
+- **Password / PIN Default Admin (4 digit):** \1234` (Segera ubah PIN ini di menu Settings setelah login pertama)`
 ## Unduhan
 - **Halaman Rilis GitHub (v1.1.0):** https://github.com/voiceschedulefdl/pamsimas-billing-pos/releases/tag/v1.1.0
 - **Unduh Langsung APK:** https://github.com/voiceschedulefdl/pamsimas-billing-pos/releases/download/v1.1.0/PAMSIMAS-Billing-POS-v1.1.0.apk
